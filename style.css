@@ -1,12 +1,43 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+/* style.css */
 
-.responsive-image {
+img {
     width: 100%;
     height: auto;
     max-width: 100%;
     display: block;
+    
+    
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    background: rgba(0, 0, 0, 0.75);
+}
+
+.logo {
+    color: goldenrod;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 3px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar ul a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.4s;
+}
+
+.navbar ul a:hover {
+    color: gold;
 }
