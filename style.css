@@ -41,3 +41,89 @@ img {
 .navbar ul a:hover {
     color: gold;
 }
+
+
+/* FIX SIDEWAYS SCROLLING ON PHONES */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body {
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Keep navigation inside the screen */
+.navbar {
+    width: 100%;
+    max-width: 100%;
+    flex-wrap: wrap;
+}
+
+.navbar ul {
+    max-width: 100%;
+    flex-wrap: wrap;
+    padding: 0;
+}
+/* MOBILE RESPONSIVENESS */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body {
+    max-width: 100%;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation on phones */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        width: 100%;
+        padding: 15px 10px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 0;
+    }
+
+    .navbar ul a {
+        font-size: 11px;
+    }
+
+}
