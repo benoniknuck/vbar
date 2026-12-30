@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    lin
     <title>V</title>
         
 </head>
@@ -14,18 +15,42 @@
         <a href="index.html" class="logo">V LOUNGE</a>
 
         <ul>
-            <li><a href="images/beer.png">Beer</a></li>
-            <li><a href="images/spirits and liqueurs.png">Spirits and liqueurs</a></li>
-            <li><a href="images/whisk.png">Whisky</a></li>
-            <li><a href="images/soft-drinks.png">Soft Drinks</a></li>
-            <li><a href="images/wine.png">Wine</a></li>
-            <li><a href="images/cocktails.png">Cocktails</a></li>
-            <li><a href="images/jp_chenet.png">Champagne</a></li>
-            <li><a href="images/hookah.png">Shisha/Hookah</a></li>
+            <li><a href="images/beer.jpg">Beer</a></li>
+            <li><a href="images/spirits and liqueurs.jpg">Spirits and liqueurs</a></li>
+            <li><a href="images/whisky.jpg">Whisky</a></li>
+            <li><a href="images/soft-drinks.jpg">Soft Drinks</a></li>
+            <li><a href="images/wine.jpg">Wine</a></li>
+            <li><a href="images/cocktails.jpg">Cocktails</a></li>
+            <li><a href="images/jp_chenet.jpg">Champagne</a></li>
+            <li><a href="images/hookah.jpg">Shisha/Hookah</a></li>
         </ul>
     </nav>
 </header>
 
-    <img src="images/barbackground.jpg" alt="Juicy-Spot">
+   
+    
+    
+     <img src="images/barbackground.jpg" usemap="#mymap" alt="menu">
+     <map name="mymap">
+        <area shape="rect" coords="14,197,232,506" href="images/beer.jpg" alt="beer">
+        <area shape="rect" coords="246,197,464,506" href="images/spirits and liqueurs.jpg" alt="spirits and liqueurs">
+        <area shape="rect" coords="478,197,696,506" href="images/whisky.jpg" alt="whisky">
+        <area shape="rect" coords="12,520,235,610" href="images/soft-drinks.jpg" alt="soft drinks">
+        <area shape="rect" coords="10,618,236,690" href="images/wine.jpg" alt="wine">
+        <area shape="rect" coords="489,414,712,687" href="images/cocktails.jpg" alt="cocktails">
+        <area shape="rect" coords="7,702,470,1059"   href="images/jp-chennet.jpg" alt="champagne">    
+        <area shape="rect" coords="482, 69,706,777" href="images/hookah.jpg" alt="hookah">
+
+     </map>
+
+     <!-- IMAGE POPUP -->
+<div class="image-popup" id="imagePopup">
+
+    <span class="close-popup" id="closePopup">&times;</span>
+
+    <img src="" id="popupImage" alt="Selected drink">
+
+</div>
+<script src="script.js"></script>
 </body>
 </html>
